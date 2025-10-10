@@ -2,11 +2,13 @@
 
 A Practical Two-Stage Method for Surgical Tool Classification and Localization
 ## Challenge
-You can find the challenge page and the final result [here](https://surgvu25.grand-challenge.org/results/)
+You can find the challenge page and the final result [here](https://surgvu25.grand-challenge.org/results/)<br>
+
+<img width="1020" height="625" alt="image" src="https://github.com/user-attachments/assets/c843cba5-fe34-4bc8-8b98-a7e57904280a" />
 
 ## Models download
-Download the models to the `model` directory. See the details about [Model Download](model/README.md)<br>
-<img width="1020" height="625" alt="image" src="https://github.com/user-attachments/assets/c843cba5-fe34-4bc8-8b98-a7e57904280a" />
+Download the models to the `model` directory. See the details about [Model Download](model/README.md)
+
 
 ## Installation
 `pip install -r requirement.txt`
